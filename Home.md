@@ -1,8 +1,10 @@
 The SMDialog class implements a simple state machine that combines speech, gestures and LED patterns for the Nao robot (Aldebaran Robotics, Fr).
 
 There are two versions:
-- ROS Smach statemachine version in `/smach` (see [[ROS Dialog state machine|ROS Dialog]])
+- ROS Smach statemachine version in `/smach` (see [[ROS Dialog state machine|ROS Dialog State Machine]])
 - Standalone version in `/`
+
+The formatting of the [[Dialog .csv|Dialog files]] files is described [[here|]]
 
 ## Dialog API
  
