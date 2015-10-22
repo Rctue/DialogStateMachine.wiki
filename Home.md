@@ -6,7 +6,7 @@ There are two versions:
 
 The formatting of the [[Dialog .csv|Dialog files]] files is described [[here|Dialog files]].
 
-## Dialog API
+## SMDialog API
  
 This class has no public methods, variables or events.
 Import statement:
