@@ -18,8 +18,8 @@ The dialog_keys section starts with a line in which the first field is "dialog_k
 Each line in the dialog_keys section defines one question or message. The format for each line is as follows:
 *	Field 1: Contains the identifier of  the question or message. The convention is to start with the string 'key' followed by word(s) reflecting the content, e.g. 'keyAskMeasurement' . Do not use spaces.
 *	Field 2: Contains the type of the utterance: 'message' or 'question'. This determines whether the robot should listen for a response or not.
-*	Field 3: Name of the gesture file. This file is searched for in PYTHONPATH. It is possible to include subdirectories in the name, but by default the class looks in david/lib/gestures.
-*	Field 4: Name of the LED pattern file. These reside in david/lib/led.
+*	Field 3: Name of the gesture file. This file is searched for in PYTHONPATH. It is possible to include subdirectories in the name, but by default the class looks in /gestures.
+*	Field 4: Name of the LED pattern file. These reside in /led.
 *	Field 5: The content of the question or message, e.g. “Do you want to do the OxyPulsometer measurement now?”
 *	Fields 6 .. : All subsequent fields are interpreted as text alternatives for the same question or message. These are optional.
  
