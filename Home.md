@@ -1,4 +1,4 @@
-# Dialogue State Machine for Non-Verbal Communication
+# Non-Verbal Communication
 As the robot has a humanoid shape it is possible to use several non-verbal social cues. The most important but sometimes overlooked non-verbal communication is approaching. A second important social cue is eye contact as it is considered to play an important role in many aspects of human-human communication such as timing and joint attention. Third, a substantial part of human-robot interaction involves understanding the robot’s intentions. To that end the robot thinks out loud and produces human-like movements. Also, human speech is usually accompanied by gesticulation, small gestures that improve understanding. Finally, as a robot is an electronic device, its non-human features like the eye LEDs are used to provide feedback to the user. In PT2 all these features are present and captured in the newly developed dialog management system.
 
 ## The Dialog Management System
