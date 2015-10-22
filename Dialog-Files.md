@@ -84,14 +84,17 @@ The following is a complete dialog configuration file. It is an abbreviated vers
 	
 					
 ## Gesture files
-Gesture files are made using Choregraphe. With choregraphe it is easy to record movements, if necessary step by step, with the real robot. You can then simply export python code to the clipboard from the context menu (see Choregraphe manual for details). Pasting and save it into a text file and you have created a gesture file. Make sure you use .py or .ges as extention.
+Gesture files are made using Choregraphe. With choregraphe it is easy to record movements, if necessary step by step, with the real robot. You can then simply export python code to the clipboard from the context menu (see Choregraphe manual for details). Pasting and save it into a text file and you have created a gesture file. Make sure you use `.py` or `.ges` as extension.
+
 The gesture file contains three lists:
 names – the names of the joints of NAO
 times – the times at which the joint angle values should occur
 keys – the joint angles for each of the joints specified in names
-Notes:
-The gesture files work with the RunMovement function in David’s david/lib/nao.py. 
-They assume the RunMovement function parameter, to_start_position is set to True, that is, the gesture files do not return NAO to the starting position.
+
+#### Notes:
+The gesture files work with the `RunMovement` function in `nao.py`. 
+They assume the `RunMovement` function parameter, `to_start_position` is set to `True`, otherwise the NAO does not return to the starting position after completing the gesture.
+
 Currently Implemented
 AttentionGesture.py - NAO  raises right arm with hand open (trying to imitate the human one finger up "just a moment" gesture)
 CommandGesture.py - NAO twists his right arm and shows the palm of his right hand to the user
@@ -110,5 +113,5 @@ FaceLeds	0	0	0	0	0.5
 FaceLeds	200	120	0	0	2
 FaceLeds	0	0	0	0	0.5
 
-For the group names use one of the following groups:
+For the group names use one of the following groups (see Aldebaran Robotics' naoqi API):
 ['AllLeds', 'AllLedsBlue', 'AllLedsGreen', 'AllLedsRed', 'BrainLeds', 'BrainLedsBack', 'BrainLedsFront',          'BrainLedsLeft', 'BrainLedsMiddle', 'BrainLedsRight', 'ChestLeds', 'EarLeds', 'FaceLed0', 'FaceLed1', 'FaceLed2', 'FaceLed3', 'FaceLed4', 'FaceLed5', 'FaceLed6', 'FaceLed7', 'FaceLedLeft0', 'FaceLedLeft1', 'FaceLedLeft2', 'FaceLedLeft3', 'FaceLedLeft4', 'FaceLedLeft5', 'FaceLedLeft6', 'FaceLedLeft7', 'FaceLedRight0', 'FaceLedRight1', 'FaceLedRight2', 'FaceLedRight3', 'FaceLedRight4', 'FaceLedRight5', 'FaceLedRight6', 'FaceLedRight7', 'FaceLeds', 'FaceLedsBottom', 'FaceLedsExternal', 'FaceLedsInternal', 'FaceLedsLeftBottom', 'FaceLedsLeftExternal', 'FaceLedsLeftInternal', 'FaceLedsLeftTop', 'FaceLedsRightBottom', 'FaceLedsRightExternal', 'FaceLedsRightInternal', 'FaceLedsRightTop', 'FaceLedsTop', 'FeetLeds', 'LeftEarLeds', 'LeftEarLedsBack', 'LeftEarLedsEven', 'LeftEarLedsFront', 'LeftEarLedsOdd', 'LeftFaceLeds', 'LeftFaceLedsBlue', 'LeftFaceLedsGreen', 'LeftFaceLedsRed', 'LeftFootLeds', 'RightEarLeds', 'RightEarLedsBack', 'RightEarLedsEven', 'RightEarLedsFront', 'RightEarLedsOdd', 'RightFaceLeds', 'RightFaceLedsBlue', 'RightFaceLedsGreen', 'RightFaceLedsRed', 'RightFootLeds']
