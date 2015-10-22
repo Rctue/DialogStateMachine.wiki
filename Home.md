@@ -4,7 +4,7 @@ There are two versions:
 - ROS Smach statemachine version in `/smach` (see [[ROS Dialog state machine|ROS Dialog State Machine]])
 - Standalone version in `/`
 
-The formatting of the [[Dialog .csv|Dialog files]] files is described [[here|]]
+The formatting of the [[Dialog .csv|Dialog files]] files is described [[here|Dialog files]].
 
 ## Dialog API
  
