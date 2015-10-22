@@ -2,9 +2,9 @@
 The most important feature of the DialogStateMachine.py is that it completely separates the content and the logic of a dialogue from the code itself. In other words what the robot says and how it carries out a conversation, what gestures it shows and which eye LED patterns accompany it is completely specified in the dialog files.
 
 There are three types of files:
-The `dialog` files, which are .csv files (semi-colon separated values in our case) that reside in david/lib/dialogs
-The `gesture` files, which are python scripts containing a movement pattern. They reside in david/lib/gestures
-The `LED pattern` files, which are .csv  (semi-colon separated values in our case) residing in david/lib/led
+The `dialog` files, which are .csv files (semi-colon separated values in our case) that reside in `/dialogs`
+The `gesture` files, which are python scripts containing a movement pattern. They reside in `/gestures`
+The `LED pattern` files, which are .csv  (semi-colon separated values in our case) residing in `/led`
 
 ## Dialog .csv files
 The dialog .csv files contain three sections:
@@ -34,20 +34,20 @@ Text containing reply1 (currently only ‘yes’, ‘no’, ‘nao stop’, and 
 Text containing the name of the key for the next question or message in case reply1 is given
 … and so on for the other replies.
 
-### Notes
+#### Notes
 It is no problem to add more and other replies, but they are currently not recognized.
 If a reply is given but not found than the DialogStateMachine ends with the default mapping. All unrecognized speech is currently mapped to ‘did not understand’
 If speech is unrecognized (ASRsphinx output is ‘did not understand’), the question will be repeated three times before it goes to the exit state given by the dialog_logic key.
 
-### Example 
+#### Example 
     dialog_logic    reply1    next_key1    reply2    next_key2	 reply3	                next_key3
     keyConfirm      yes	      keyDeny	   no	     keyAccept	 did not understand	keyDeny
 
 After question “keyConfirm” has been asked, a reply of “yes” will take the conversation to message “keyDeny” , “no” will go to message “keyAccept” and “did not understand” will go to “keyDeny”, but only after asking this same question 3 times in a row.
 
-## Section message_logic
-The message_logic section specifies what should happen after a message has been said. In this case there is no answer, but sometimes one still needs to specify where to go to next, or in which state to end.
-The dialog .csv file should contain a row with message_logic in the first column. As before other columns in this row are ignored. They are used only for human reading i.e. headers.
+##3 Section message_logic
+The `message_logic` section specifies what should happen after a message has been said. In this case there is no answer, but sometimes one still needs to specify where to go to next, or in which state to end.
+The `dialog.cv` file should contain a row with message_logic in the first column. As before other columns in this row are ignored. They are used only for human reading i.e. headers.
 
 The rows below the section header message_logic are interpreted as containing a logical mapping between keys of the questions and messages. Each line specifies for a given messge key the follow-up keys. If a key is missing the program will use the default mapping to exit the state machine (the default is top_yes, see DialogStateMachine). The keys that are being mapped to should be defined in the section dialog_keys. In addition the special keys endYes and endNo can be used. The specify with which state the DialogStateMachine ends. If multiple keys are given the DialogStateMachine will randomly pick one of them.
 
