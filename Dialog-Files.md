@@ -11,20 +11,6 @@ The dialog .csv files contain three sections:
     dialog_keys  
     dialog_logic  
     message_logic  
-
-
- 
-### Configuration files
- 
-An important feature of the SMDialog class is that it completely separates the content and logic of a dialog from the code itself. In other words, what the robot says and how it carries out a conversation, what gestures it shows and which eye LED patterns accompany it is completely specified through configuration files.
- 
-###	Dialog configuration files
-The dialog configuration files are .csv files (semi-colon separated values in our case) that reside in david/lib/dialogs.
- 
-They contain three sections:
-1.	dialog_keys  
-2.	dialog_logic  
-3.	message_logic  
  
 ###	Section dialog_keys:
 The dialog_keys section defines the questions and messages that the robot can use in this dialog. 
